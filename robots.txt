@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://sujanbasu.surge.sh/sitemap.xml
+Sitemap: https://sujanbasutrader.github.io/sitemap.xml
